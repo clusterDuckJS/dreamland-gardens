@@ -1,0 +1,58 @@
+/* Design Tokens inspired by minimalist botanical editorial storefronts */
+:root {
+  /* Surfaces */
+  --color-bg: #ffffff;
+  --color-surface: #f5f5f5;
+  --color-surface-hero: #f3f3f2;
+  --color-surface-promo: #f4f4f4;
+  --color-surface-card: #f6f6f6;
+  --color-surface-drawer: #f7f7f7;
+  --color-surface-tint: #f0f4ec;
+
+  /* Brand Accent (Botanical Leaf Green) */
+  --color-brand: #518432;
+  --color-brand-text: #416d26; /* >= 5.7:1 contrast on #ffffff */
+  --color-brand-dark: #385f21;
+  --color-brand-soft: rgba(81, 132, 50, 0.1);
+
+  /* Secondary Badge Accent (Warm Amber) */
+  --color-amber: #e5ae49;
+  --color-amber-text: #222222; /* High contrast on amber pill */
+
+  /* Neutrals */
+  --color-ink: #111111;
+  --color-ink-strong: #000000;
+  --color-ink-secondary: #4a4a4a;
+  --color-ink-muted: #666666; /* AA contrast on white & #f6f6f6 */
+  --color-border: #e5e5e5;
+  --color-border-strong: #c8c8c8;
+  --color-border-active: #111111;
+
+  /* Status */
+  --color-danger: #a63226;
+  --color-danger-bg: #fbeeee;
+
+  /* Typography */
+  --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii — sharp editorial geometry with signature leaf badge & circles */
+  --radius-none: 0px;
+  --radius-leaf: 20px 0px;
+  --radius-pill: 9999px;
+
+  /* Elevation — flat hairline design, shadow only on floating quick actions */
+  --shadow-action: 0 3px 20px rgba(0, 0, 0, 0.1);
+  --shadow-drawer: -12px 0 40px rgba(0, 0, 0, 0.08);
+
+  /* Layout */
+  --container-wide: 1440px;
+  --container-content: 1320px;
+  --header-height: 76px;
+  --space-gutter: clamp(1rem, 3vw, 2.5rem);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-med: 280ms;
+}
